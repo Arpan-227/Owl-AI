@@ -1,0 +1,151 @@
+/* 🌈 Animated Gradient Background */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(-45deg, #7f7fd5, #86a8e7, #91eae4, #9face6);
+  background-size: 400% 400%;
+  animation: gradientBG 10s ease infinite;
+  color: #222;
+  text-align: center;
+  transition: opacity 0.6s ease;
+}
+
+/* Background animation */
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Header styling */
+header {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 15px;
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+h1 {
+  margin: 0;
+  color: #fff;
+  font-size: 2rem;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+
+nav a.active,
+nav a:hover {
+  background: #fff;
+  color: #333;
+}
+
+/* Main content card */
+main {
+  max-width: 800px;
+  margin: 40px auto;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+}
+
+h2 {
+  color: #2b4b8a;
+  margin-bottom: 10px;
+}
+
+h3 {
+  color: #333;
+  margin-top: 25px;
+}
+
+ul {
+  text-align: left;
+  margin: 0 auto;
+  max-width: 600px;
+  line-height: 1.8;
+}
+
+.qa {
+  text-align: left;
+  margin: 0 auto;
+  max-width: 650px;
+}
+
+.qa h4 {
+  color: #2b4b8a;
+  margin-top: 20px;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  background: linear-gradient(90deg, #007bff, #00d4ff);
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  margin: 25px 10px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.btn:hover {
+  transform: scale(1.1);
+  background: linear-gradient(90deg, #0056b3, #0091ff);
+}
+
+/* Footer */
+footer {
+  margin-top: 30px;
+  color: #fff;
+  padding: 15px;
+  font-weight: 500;
+  backdrop-filter: blur(5px);
+}
+/* Intro Section */
+.intro {
+  margin-top: 30px;
+  text-align: center;
+  color: #fff;
+  animation: fadeIntro 1.5s ease-in-out;
+}
+
+.intro-content {
+  padding: 40px 20px;
+}
+
+.fade-in {
+  opacity: 0;
+  animation: fadeIn 2s forwards;
+}
+
+.fade-in-delay {
+  opacity: 0;
+  animation: fadeIn 2s forwards;
+  animation-delay: 1s;
+}
+
+/* Keyframes for fade effects */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIntro {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
